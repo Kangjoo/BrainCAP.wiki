@@ -6,4 +6,4 @@ For detailed instructions on how to run PyCap on your dataset, see the following
 
 [Setting up a study for PyCap](../Study-Setup)
 
-[Running PyCap](../Running-PyCap)
+[Running PyCap](./Running-PyCap)
